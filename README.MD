@@ -10,8 +10,8 @@ Người chơi điều khiển xe để nhận hàng sau đó giao hàng đến 
 ## ⚔️ Gameplay
 
 * 🎯 Độ khó **tăng dần số màn**
-* 👾 Số lượng thùng hàng **tăng theo level**
-* 🔥 Gameplay nhanh, đòi hỏi phản xạ tốt, trí nhớ tốt và sự kiên nhẫn
+* 📦 Số lượng thùng hàng **tăng theo level**
+* 🔥 Gameplay vừa phải, đòi hỏi phản xạ tốt, trí nhớ tốt và sự kiên nhẫn cao
 
 ---
 
